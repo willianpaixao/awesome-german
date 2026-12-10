@@ -20,3 +20,6 @@
 * [PONS 600 ÜBUNGEN DEUTSCH ALS FREMDSPRACHE](http://de.pons.com/grammatik-u-wortschatz/sprachtraining-grammatik-wortschatz-aussprache/pons-600-uebungen-deutsch-als-fremdsprache-978-3-12-562858-8/deutsch)
 * [PONS 250 GRAMMATIK-ÜBUNGEN DEUTSCH ALS FREMDSPRACHE](https://de.pons.com/grammatik-u-wortschatz/sprachtraining-grammatik-wortschatz-aussprache/pons-250-grammatik-uebungen-deutsch-als-fremdsprache-978-3-12-562879-3/deutsch)
 * [PONS PRAXIS-GRAMMATIK DEUTSCH ALS FREMDSPRACHE](https://de.pons.com/grammatik-u-wortschatz/sprachtraining-grammatik-wortschatz-aussprache/pons-praxis-grammatik-deutsch-als-fremdsprache-978-3-12-562897-7/deutsch)
+
+### Reading practice
+* [Library of Alexandria – Learn German by reading](https://libraryofalexandria.com/pages/learn-german) - Classic books to read and listen to, graded easy/medium/challenging, with a free preview of every book and a free trial.
