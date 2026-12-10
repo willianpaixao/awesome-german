@@ -23,5 +23,3 @@
 
 ### Reading practice
 * [Library of Alexandria – Learn German by reading](https://libraryofalexandria.com/pages/learn-german) - Classic books to read and listen to, graded easy/medium/challenging, with a free preview of every book and a free trial.
-
-
