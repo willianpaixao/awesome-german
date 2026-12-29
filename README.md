@@ -122,6 +122,7 @@ A great source of information to learn and practice German as a foreign language
 
 * Podcast & Radio Addict [\[app\]](https://play.google.com/store/apps/details?id=com.bambuna.podcastaddict)
 * [TuneIn Radio](http://tunein.com/) [\[app\]](https://play.google.com/store/apps/details?id=tunein.player)
+* [Beeblio](https://beebl.io/) [\[app\]](https://apps.apple.com/app/id1551347526) [\[app\]](https://play.google.com/store/apps/details?id=io.beebl.app)
 
 ## Podcasts
 
